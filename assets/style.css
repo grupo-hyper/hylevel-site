@@ -256,6 +256,7 @@ main{position:relative;z-index:1}
 .entrar.in .etapas li::before{background:var(--accent);border-color:var(--accent)}
 .etapas b{display:block;font-family:var(--font-cond);font-weight:600;font-size:.85rem;letter-spacing:.2em;color:var(--accent);margin-bottom:.4rem}
 .etapas span{font-family:var(--font-display);font-weight:500;font-size:1.05rem}
+.entrar-cta{margin-top:3rem}
 
 /* 8.7 app do membro: o cartão numerado */
 .app .grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem 5rem;align-items:center}
@@ -311,9 +312,11 @@ main{position:relative;z-index:1}
 .footer .grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2.5rem}
 .footer .assinatura{font-family:var(--font-display);font-weight:500;font-size:1.3rem;color:var(--text-primary);max-width:22ch}
 .footer .desc{margin-top:1rem;max-width:40ch}
-.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;align-content:start}
 .footer a{text-decoration:none;color:var(--text-secondary);transition:color .3s}
 .footer a:hover{color:var(--text-primary)}
+.footer .social{display:inline-flex;vertical-align:top;align-items:center;gap:.65rem}
+.footer .ico{width:18px;height:18px;flex:none;color:#fff}
 .footer .legal{margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(201,206,214,.08);font-family:var(--font-cond);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 .footer .logo-foot{width:110px;opacity:.8;margin-bottom:1rem}
 
