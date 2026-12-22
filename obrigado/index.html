@@ -80,9 +80,28 @@
   <div class="wrap">
     <div class="legal">
       <span>© 2026 HyLevel Club</span>
+      <a href="../privacidade/">Política de Privacidade</a>
       <span>Rio de Janeiro</span>
     </div>
   </div>
 </footer>
+
+<script>
+/* Conversão: conta um lead por pedido enviado. A marca vem do formulário (app.js),
+   então abrir ou recarregar esta página não conta de novo. Nenhum dado pessoal é enviado. */
+(function () {
+  try {
+    if (sessionStorage.getItem('hl_lead') !== '1') return;
+    sessionStorage.removeItem('hl_lead');
+  } catch (err) { return; }
+  gtag('event', 'generate_lead', { send_to: 'G-CDTME01X88' });
+  // O Pixel é carregado pelo Tag Manager e pode chegar depois desta linha.
+  var tentativas = 0;
+  (function pixel() {
+    if (window.fbq) { window.fbq('track', 'Lead'); return; }
+    if (++tentativas < 40) setTimeout(pixel, 250);
+  })();
+})();
+</script>
 </body>
 </html>

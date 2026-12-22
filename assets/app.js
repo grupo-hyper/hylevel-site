@@ -634,6 +634,16 @@
 
   var navSolid = false;
 
+  // No celular, "Convite" surge na barra depois da abertura e sai quando o formulário chega.
+  var conviteSec = document.getElementById('convite');
+  var conviteOn = false;
+  function paintConvite(y) {
+    if (!nav || !conviteSec) return;
+    var vh = window.innerHeight;
+    var on = y > vh * 0.9 && conviteSec.getBoundingClientRect().top > vh * 0.6;
+    if (on !== conviteOn) { conviteOn = on; nav.classList.toggle('convite-on', on); }
+  }
+
   function onScroll() {
     var y = window.pageYOffset || document.documentElement.scrollTop || 0;
     var solid = y > 40;
@@ -641,6 +651,7 @@
       navSolid = solid;
       if (nav) nav.classList.toggle('solid', solid);
     }
+    paintConvite(y);
     paintRota();
     kick();
   }
@@ -781,7 +792,10 @@
         origem: 'site', pagina: window.location.pathname, referer: document.referrer || '',
         utm: utm(), gclid: param('gclid'), fbclid: param('fbclid')
       };
-      var done = function () { formBox.classList.add('enviado'); window.location.assign('obrigado/'); };
+      var done = function () {
+        try { sessionStorage.setItem('hl_lead', '1'); } catch (err) { /* sem armazenamento: só não mede */ }
+        formBox.classList.add('enviado'); window.location.assign('obrigado/');
+      };
       var fail = function () { btnEnviar.disabled = false; btnEnviar.textContent = rotulo; formBox.classList.add('falhou'); };
       if (!LEAD_ENDPOINT) { fail(); return; }
       fetch(LEAD_ENDPOINT, {

@@ -72,6 +72,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .nav-links a{font-family:var(--font-cond);font-weight:500;font-size:.92rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--text-secondary);transition:color .3s var(--ease-soft)}
 .nav-links a:hover{color:var(--text-primary)}
 .nav .btn{padding:.65rem 1.1rem;font-size:.88rem}
+.nav-convite,.nav-convidar{display:none}
 .nav-toggle{display:none;width:44px;height:44px;flex-direction:column;justify-content:center;gap:5px;align-items:center}
 .nav-toggle span{display:block;width:22px;height:1.5px;background:var(--text-primary);transition:transform .35s var(--ease-out),opacity .3s}
 .nav.open .nav-toggle span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
@@ -292,6 +293,7 @@ main{position:relative;z-index:1}
 .form .erro{font-family:var(--font-text);font-size:.85rem;letter-spacing:0;text-transform:none;color:#E2A79B;min-height:1.2em}
 .form .consent{display:flex;gap:.7rem;align-items:flex-start;font-family:var(--font-text);font-size:.9rem;letter-spacing:0;text-transform:none;color:var(--text-secondary)}
 .form .consent input{width:18px;height:18px;margin-top:.15rem;accent-color:var(--accent)}
+.form .consent a{color:var(--text-primary);text-underline-offset:3px}
 .form .acoes{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-top:.4rem}
 .form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .form .nota{font-size:.85rem;color:var(--text-secondary);margin-top:1rem}
@@ -357,6 +359,11 @@ main{position:relative;z-index:1}
 }
 @media (max-width:720px){
   .nav .btn{display:none}
+  .nav-toggle{order:1}
+  .nav-convite{display:block;padding:.8rem .2rem;font-family:var(--font-cond);font-weight:500;font-size:.86rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--accent);opacity:0;visibility:hidden;transition:opacity .7s var(--ease-soft),visibility .7s}
+  .nav.convite-on:not(.open) .nav-convite{opacity:1;visibility:visible}
+  .nav-convidar{display:block;margin-top:.6rem;padding-top:2rem;border-top:1px solid var(--accent-line)}
+  .nav.open .nav-convidar a{color:var(--text-primary)}
   .nav .logo{width:98px}
   .convidados .lista{grid-template-columns:1fr 1fr;gap:1.6rem 1rem}
   .formatos li{grid-template-columns:1fr;gap:.2rem}
