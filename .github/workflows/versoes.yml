@@ -1,0 +1,10 @@
+name: Versão do CSS e do JS
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/versionar.py --check
