@@ -255,6 +255,7 @@ main{position:relative;z-index:1}
 .entrar.in .etapas li::before{background:var(--accent);border-color:var(--accent)}
 .etapas b{display:block;font-family:var(--font-cond);font-weight:600;font-size:.85rem;letter-spacing:.2em;color:var(--accent);margin-bottom:.4rem}
 .etapas span{font-family:var(--font-display);font-weight:500;font-size:1.05rem}
+.entrar-cta{margin-top:3rem}
 
 /* 8.7 app do membro: o cartão numerado */
 .app .grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem 5rem;align-items:center}
