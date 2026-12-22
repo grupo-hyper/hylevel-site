@@ -740,7 +740,7 @@
           else if (input.type === 'tel' && v.replace(/\D/g, '').length < 10) msg = 'Confira o WhatsApp, com DDD.';
           marcar(input, msg);
         }
-        if (msg) ok = false;
+        if (msg) { if (ok) input.focus(); ok = false; }
       });
       return ok;
     }
@@ -762,7 +762,8 @@
       var first = (dois ? etapa2 : etapa1).querySelector('input');
       if (first) first.focus();
     }
-    btnContinuar.addEventListener('click', function () { if (validar(etapa1)) irPara(2); });
+    function avancar() { if (validar(etapa1)) irPara(2); }
+    btnContinuar.addEventListener('click', avancar);
     btnVoltar.addEventListener('click', function () { irPara(1); });
 
     function utm() {
@@ -779,6 +780,8 @@
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      // Enter na etapa 1 dispara o envio do formulário: aqui ele só avança.
+      if (!etapa1.hidden) { avancar(); return; }
       if (!validar(etapa2)) return;
       formBox.classList.remove('falhou');
       btnEnviar.disabled = true;
