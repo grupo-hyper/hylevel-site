@@ -26,6 +26,37 @@
 <meta property="og:site_name" content="HyLevel Club">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://hylevelclub.com.br/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hylevelclub.com.br/#club",
+      "name": "HyLevel Club",
+      "url": "https://hylevelclub.com.br/",
+      "logo": "https://hylevelclub.com.br/assets/logo-busca.png",
+      "image": "https://hylevelclub.com.br/assets/hero-ending.jpg",
+      "description": "Club de negócios que reúne fundadores, CEOs e C-levels que comandam empresas no Rio de Janeiro, com entrada por indicação.",
+      "foundingDate": "2023",
+      "areaServed": { "@type": "City", "name": "Rio de Janeiro" },
+      "parentOrganization": { "@type": "Organization", "name": "Hyper Group", "legalName": "HYPER CONSULTORIA, TECNOLOGIA E MARKETING LTDA." },
+      "sameAs": [
+        "https://www.instagram.com/hylevelclub",
+        "https://www.linkedin.com/company/hylevel-club"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://hylevelclub.com.br/#site",
+      "name": "HyLevel Club",
+      "url": "https://hylevelclub.com.br/",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://hylevelclub.com.br/#club" }
+    }
+  ]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0E14'/%3E%3Cpath d='M16 14v36M16 30h12M28 20v30M44 14 34 50' stroke='%23C9CED6' stroke-width='6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,6 +90,8 @@
 <main id="main" tabindex="-1">
 
   <section class="hero" id="topo" aria-label="Um voo pelo Rio de Janeiro, do nascer do sol ao jantar">
+    <!-- Título único da página; as versões do voo e do celular abaixo são só visuais -->
+    <h1 class="visually-hidden">O club de negócios dos CEOs do Rio.</h1>
     <div class="stage" id="stage">
       <picture class="poster" id="poster">
         <source media="(max-width: 720px),(orientation: portrait) and (max-width: 1024px),(orientation: portrait) and (pointer: coarse),(orientation: landscape) and (pointer: coarse) and (max-height: 560px),(prefers-reduced-motion: reduce)" srcset="assets/hero-ending-1200.jpg 1200w, assets/hero-ending.jpg 1920w" sizes="100vw" width="1920" height="1086">
@@ -71,7 +104,7 @@
         <!-- Cristo Redentor: 0 a 8 s do voo -->
         <div class="band band-left" data-a="0.00" data-b="0.165" data-entry="depth">
           <span class="kicker">O que somos</span>
-          <h1 class="title" data-split="word">O club de negócios dos CEOs do Rio.</h1>
+          <p class="title" data-split="word" aria-hidden="true">O club de negócios dos CEOs do Rio.</p>
         </div>
         <!-- Arcos da Lapa: 10 a 15 s -->
         <div class="band band-top-right" data-a="0.23" data-b="0.395" data-entry="grid">
@@ -119,7 +152,7 @@
 
       <div class="hero-static" id="hero-static">
         <span class="kicker">O que somos</span>
-        <h1>O club de negócios dos CEOs do Rio.</h1>
+        <p class="titulo" aria-hidden="true">O club de negócios dos CEOs do Rio.</p>
         <p>Encontros reservados entre fundadores, CEOs e C-levels que comandam empresas no Rio de Janeiro. Sem plateia e sem pitch: conversa entre pares, com entrada por indicação.</p>
         <div class="cta-row">
           <a class="btn btn-accent" href="#convite">Solicitar convite para o Dinner</a>

@@ -110,6 +110,7 @@ main{position:relative;z-index:1}
 .band .kicker{color:var(--accent);margin-bottom:.9rem;text-shadow:var(--tshadow)}
 .band .line{font-family:var(--font-display);font-weight:600;font-size:clamp(1.7rem,1.1rem + 2.2vw,3.1rem);line-height:1.1}
 .band .title{font-family:var(--font-display);font-weight:600;font-size:var(--text-h1);line-height:1.05}
+.band-left .title{letter-spacing:-.01em;text-wrap:balance}
 .band .fecho{font-size:clamp(2rem,1.3rem + 3vw,4rem)}
 .band .em{color:var(--accent-hover)}
 .band .hint{display:inline-block;margin-top:1.4rem;font-family:var(--font-cond);font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--text-secondary);opacity:var(--ks,0)}
@@ -142,8 +143,8 @@ main{position:relative;z-index:1}
 /* hero estático: celular, retrato, movimento reduzido */
 .hero-static{display:none;position:absolute;inset:0;z-index:3;padding:calc(76px + 4vh) var(--gutter) 9vh;flex-direction:column;justify-content:flex-end;gap:1rem;text-shadow:var(--tshadow);background:linear-gradient(180deg,rgba(11,14,20,.15),rgba(11,14,20,.72) 58%,var(--canvas))}
 .hero-static .kicker{color:var(--accent)}
-.hero-static h1{font-size:clamp(2.2rem,8vw,3.4rem)}
 .hero-static p{color:#D6DAE0;max-width:44ch}
+.hero-static .titulo{font-family:var(--font-display);font-weight:600;font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0;color:inherit;max-width:none}
 .hero-static .cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.4rem}
 .hero-static .btn{text-shadow:none}
 .tese-static{display:none}
